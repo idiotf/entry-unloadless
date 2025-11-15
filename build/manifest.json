@@ -1,0 +1,10 @@
+{
+  "name": "Entry Unloadless",
+  "description": "엔트리 노하우&팁 글쓰기 중 나가지는 것을 방지합니다.",
+  "version": "0.0.1",
+  "manifest_version": 3,
+  "content_scripts": [{
+    "matches": ["https://playentry.org/*"],
+    "js": ["dist/index.js"]
+  }]
+}

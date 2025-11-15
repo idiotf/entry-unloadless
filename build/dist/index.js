@@ -1,1 +1,1 @@
-(()=>{addEventListener("beforeunload",(e)=>{if(location.pathname=="/community/tips/write")e.preventDefault()});})();
+(()=>{addEventListener("beforeunload",(e)=>{if(location.pathname=="/community/tips/write")e.preventDefault()});next.router.push=((e)=>(t,n,a)=>{if(location.pathname=="/community/tips/write")location.assign(t);else e(t,n,a)})(next.router.push.bind(next.router));})();

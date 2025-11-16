@@ -1,9 +1,6 @@
 {
   "name": "entry-unloadless",
   "module": "src/index.ts",
-  "devDependencies": {
-    "@types/bun": "latest"
-  },
   "peerDependencies": {
     "typescript": "^5"
   },
